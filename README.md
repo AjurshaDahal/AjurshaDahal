@@ -50,7 +50,7 @@ I'm a Computer Science undergraduate at Kathmandu University with an interest in
 ![GitHub](https://img.shields.io/badge/GitHub-FADADD?style=flat-square&logo=github&logoColor=85445D)
 ![VS Code](https://img.shields.io/badge/VS_Code-F8C8DC?style=flat-square&logo=visualstudiocode&logoColor=85445D)
 ![Jupyter](https://img.shields.io/badge/Jupyter-FADADD?style=flat-square&logo=jupyter&logoColor=85445D)
-
+![Git](https://img.shields.io/badge/Git-FADADD?style=flat-square&logo=git&logoColor=85445D)
 ---
 
 ### 💻 Featured Projects

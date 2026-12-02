@@ -34,7 +34,6 @@ I'm a Computer Science undergraduate at Kathmandu University with an interest in
 
 **AI & Machine Learning**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-F8C8DC?style=flat-square&logo=pytorch&logoColor=85445D)
 ![YOLO](https://img.shields.io/badge/YOLO-FADADD?style=flat-square&logoColor=85445D)
 ![OpenCV](https://img.shields.io/badge/OpenCV-F8C8DC?style=flat-square&logo=opencv&logoColor=85445D)
 ![NumPy](https://img.shields.io/badge/NumPy-FADADD?style=flat-square&logo=numpy&logoColor=85445D)
@@ -43,7 +42,7 @@ I'm a Computer Science undergraduate at Kathmandu University with an interest in
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-F8C8DC?style=flat-square&logo=fastapi&logoColor=85445D)
 ![MySQL](https://img.shields.io/badge/MySQL-FADADD?style=flat-square&logo=mysql&logoColor=85445D)
-![MongoDB](https://img.shields.io/badge/MongoDB-F8C8DC?style=flat-square&logo=mongodb&logoColor=85445D)
+
 
 **Tools**
 
